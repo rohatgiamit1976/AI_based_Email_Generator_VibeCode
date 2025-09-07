@@ -1,0 +1,5 @@
+{
+  "name": "AI Email HTML Generator",
+  "description": "An AI-powered application to generate responsive and client-compatible HTML email code from text prompts, images, or existing templates, with customizable brand styles.",
+  "requestFramePermissions": []
+}
